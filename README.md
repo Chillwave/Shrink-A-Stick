@@ -26,7 +26,7 @@ The shrink runs entirely at the **block (sector) level** and never opens a file 
 
 ## Usage
 
-1. Save `Shrink-a-Stick_v2.1.1.ps1` locally (it must run from a saved `.ps1` so it can relaunch elevated).
+1. Save `Shrink-a-Stick.ps1` locally (it must run from a saved `.ps1` so it can relaunch elevated).
 2. Right-click → **Run with PowerShell**, and approve the elevation prompt.
 3. Select the USB stick from the drop-down (**Refresh** if it isn't listed).
 4. Click **Scan** to read its layout — disk, model, serial, partition style, file system, size, used, and free.
@@ -67,7 +67,3 @@ The FAT itself keeps its original size (a slightly oversized FAT is valid), so t
 ## Disclaimer
 
 Repartitioning tools can destroy data. This utility modifies partition tables and file-system structures on the selected device. Use at your own risk, confirm the target carefully, and keep a backup of anything you can't afford to lose.
-
-## License
-
-MIT (see `LICENSE`).
